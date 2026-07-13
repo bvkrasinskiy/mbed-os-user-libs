@@ -1,0 +1,15 @@
+{
+    "target_overrides": {
+        "*": {
+            "platform.stdio-baud-rate": 115200,
+            "platform.default-serial-baud-rate": 115200,
+            "platform.stdio-convert-newlines": true
+        },
+        "LPC1768": {
+            "target.features_remove": ["NANOSTACK", "BLE", "LWIP"]
+        },
+        "NUCLEO_F091RC": {
+            "target.features_remove": ["NANOSTACK", "BLE", "LWIP"]
+        }
+    }
+}

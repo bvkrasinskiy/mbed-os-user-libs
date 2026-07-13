@@ -1,0 +1,32 @@
+= System will be rebooted due to a fatal error =
+
+(before main) mbed_error_reboot_callback invoked with the following error context:
+    Status      : 0x[0-9a-fA-F]+
+    Value       : 0x[0-9a-fA-F]+
+    Address     : 0x[0-9a-fA-F]+
+    Reboot count: 0x[0-9a-fA-F]+
+    CRC         : 0x[0-9a-fA-F]+
+
+This is the crash reporting Mbed OS example
+2nd run: Retrieve the fault context using mbed_get_reboot_fault_context
+    R0   : 0x[0-9a-fA-F]+
+    R1   : 0x[0-9a-fA-F]+
+    R2   : 0x[0-9a-fA-F]+
+    R3   : 0x[0-9a-fA-F]+
+    R4   : 0x[0-9a-fA-F]+
+    R5   : 0x[0-9a-fA-F]+
+    R6   : 0x[0-9a-fA-F]+
+    R7   : 0x[0-9a-fA-F]+
+    R8   : 0x[0-9a-fA-F]+
+    R9   : 0x[0-9a-fA-F]+
+    R10   : 0x[0-9a-fA-F]+
+    R11   : 0x[0-9a-fA-F]+
+    R12   : 0x[0-9a-fA-F]+
+    SP   : 0x[0-9a-fA-F]+
+    LR   : 0x[0-9a-fA-F]+
+    PC   : 0x[0-9a-fA-F]+
+    xPSR : 0x[0-9a-fA-F]+
+    PSP  : 0x[0-9a-fA-F]+
+    MSP  : 0x[0-9a-fA-F]+
+
+Mbed OS crash reporting example completed
